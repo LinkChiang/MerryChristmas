@@ -83,7 +83,7 @@ html,body{height:100%;overflow:hidden;background:#04070e;overscroll-behavior:non
     <div class="to" id="toLine" style="display:none"></div>
     <div class="msg" id="msgLine"></div>
   </div>
-  <div class="wxtip" id="wxTip" style="display:none">点右上角 · 分享给想念的人</div>
+  <！--<div class="wxtip" id="wxTip" style="display:none">点右上角 · 分享给想念的人</div>-->
 </div>
 <audio id="bgm" loop preload="auto" playsinline webkit-playsinline></audio>
 <script>
@@ -95,7 +95,8 @@ html,body{height:100%;overflow:hidden;background:#04070e;overscroll-behavior:non
 
   var q={};
   try{ q=new URLSearchParams(location.search); }catch(e){ q={get:function(){return null;}}; }
-  var to=q.get('to'), msg=q.get('msg');
+  var to='丹辞'
+  var msg=q.get('msg');
   if(to){
     var tl=document.getElementById('toLine');
     tl.textContent='致 '+to; tl.style.display='block';
