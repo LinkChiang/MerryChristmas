@@ -83,7 +83,6 @@ html,body{height:100%;overflow:hidden;background:#04070e;overscroll-behavior:non
     <div class="to" id="toLine" style="display:none"></div>
     <div class="msg" id="msgLine"></div>
   </div>
-  <！--<div class="wxtip" id="wxTip" style="display:none">点右上角 · 分享给想念的人</div>-->
 </div>
 <audio id="bgm" loop preload="auto" playsinline webkit-playsinline></audio>
 <script>
@@ -102,7 +101,7 @@ html,body{height:100%;overflow:hidden;background:#04070e;overscroll-behavior:non
     tl.textContent='致 '+to; tl.style.display='block';
     document.title='Merry Christmas · Dancy';
   }
-  document.getElementById('msgLine').textContent = msg || '愿你被温柔以待，所愿皆成真';
+  document.getElementById('msgLine').textContent = msg || '愿快乐与你环环相扣，所愿皆成真';
   if(/MicroMessenger/i.test(navigator.userAgent)){
     document.getElementById('wxTip').style.display='block';
   }
